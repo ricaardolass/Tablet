@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste de PDF 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <button id="btn_mostrar" style="height: 100px; width: 100px;">Mostrar PDF</button>
+    <br>
+
+    <iframe id="pdf_viewer" src="" style="height: 300px; width: 300px;"></iframe>
+
+    <script>
+        document.getElementById('btn_mostrar').addEventListener('click', function() {
+            document.getElementById('pdf_viewer').src = 'pdf/CertificadoERS PAREDE II.pdf';
+        });
+    </script>
+
+</body>
+</html>
